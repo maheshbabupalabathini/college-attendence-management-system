@@ -4,7 +4,7 @@ function Footer() {
   return (
     <footer className="footer">
       <h3>
-        © 2026 College Fees Management System
+        © 2026 College Attendence  Management System
       </h3>
     </footer>
   );
